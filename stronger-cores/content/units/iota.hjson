@@ -39,7 +39,7 @@ weapons: [
         recoil: 1
         shoot: {
             firstShotDelay: 20
-            shots: 3
+            shots: 2
             shotDelay: 4
         }
         shootSound: shootAlpha
@@ -47,9 +47,9 @@ weapons: [
         bullet: {
             type: BasicBulletType
             speed: 4
-            damage: 12
+            damage: 11
             lightning: 1
-            lightningDamage: 6
+            lightningDamage: 5
             scaleKeepVelocity: true
             width: 8
             height: 8
