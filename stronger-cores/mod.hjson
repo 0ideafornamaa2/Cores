@@ -1,0 +1,24 @@
+name: "cores"
+displayName: "Stronger Cores"
+author: "[#88a4ff[]]Zorro"
+version: 0.1
+minGameVersion: 160
+dependencies: []
+// repo
+description: 
+''' 
+Adds optional Core: Foundation and Core: Nucleus upgrades using mid-or-late game resources.
+Also resprites some copy-paste sprites such as Hydrogen, Nitrogen, Cyanogen, Mend Projector, walls.
+
+Translateable to:
+English
+Українська
+Русский
+''' 
+contentOrder: [
+    core-stronghold
+    core-nexus
+
+    iota
+    zeta
+]

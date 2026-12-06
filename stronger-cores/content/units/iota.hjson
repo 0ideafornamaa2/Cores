@@ -1,0 +1,91 @@
+type: flying
+isEnemy: false
+targetBuildingsMobile: false
+flying: true
+lowAltitude: true
+
+mineSpeed: 7
+mineTier: 2
+buildSpeed: 0.85
+itemCapacity: 60
+
+health: 260
+hitSize: 10
+speed: 3.5
+drag: 0.06
+accel: 0.11
+rotateSpeed: 18
+fogRadius: 0
+engineOffset: 6
+
+controller: BuilderAI
+
+abilities: [
+    {
+        type: RepairFieldAbility
+        amount: 15
+        reload: 60
+        range: 60
+    }
+]
+
+weapons: [
+    {
+        name: iota-weapon
+        top: false
+        reload: 25
+        x: 3
+        y: 2
+        recoil: 1
+        shoot: {
+            firstShotDelay: 20
+            shots: 3
+            shotDelay: 4
+        }
+        shootSound: shootAlpha
+        
+        bullet: {
+            type: BasicBulletType
+            speed: 4
+            damage: 12
+            lightning: 1
+            lightningDamage: 6
+            scaleKeepVelocity: true
+            width: 8
+            height: 8
+            lifetime: 60
+            buildingDamageMultiplier: 0
+            homingPower: 0.035
+            
+            hitEffect: hitBulletColor
+            despawnEffect: hitBulletColor
+            shootEffect: shootSmallColor
+            smokeEffect: hitLaserColor
+            
+            trailWidth: 1.5
+            trailLength: 5
+            trailColor: ffe18f
+            backColor: ffe18f
+            hitColor: ffe18f
+            lightColor: ffe18f
+            frontColor: ffffff
+
+            chargeEffect: {
+                type: ParticleEffect
+                particles: 1
+                lifetime: 20
+                sizeFrom: 5
+                sizeTo: 0
+                length: 0
+                baseLength: 0
+                cone: 360
+                interp: pow2In
+                followParent: true
+                rotWithParent: true
+                colorFrom: ffe18f00
+                colorTo: ffe18f
+            }
+        }
+    }
+]
+alwaysUnlocked: false
