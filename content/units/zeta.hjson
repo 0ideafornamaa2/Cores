@@ -1,0 +1,140 @@
+type: flying
+isEnemy: false
+targetBuildingsMobile: false
+flying: true
+lowAltitude: true
+
+mineSpeed: 8
+mineTier: 3
+buildSpeed: 1.2
+itemCapacity: 80
+
+health: 510
+hitSize: 15
+speed: 3.8
+drag: 0.06
+accel: 0.12
+rotateSpeed: 20
+fogRadius: 0
+engineOffset: 6
+
+controller: BuilderAI
+
+abilities: [
+      {
+        type: ShieldArcAbility
+        max: 210
+        cooldown: 600
+        regen: 0.6
+        angle: 90
+        width: 4
+        x: 0
+        y: -7
+        radius: 20
+    }
+]
+
+weapons: [
+    {
+        name: zeta-weapon
+        top: false
+        reload: 30
+        x: 6
+        y: 0
+        recoil: 1
+        shoot: {
+            firstShotDelay: 20
+            shots: 3
+            shotDelay: 4
+        }
+        shootSound: explosionCleroi
+        
+        bullet: {
+            type: BasicBulletType
+            speed: 3
+            damage: 28
+            scaleKeepVelocity: true
+            width: 6
+            height: 9
+            lifetime: 60
+            buildingDamageMultiplier: 0.2
+            homingPower: 0.08
+            
+            hitEffect: hitBulletColor
+            despawnEffect: hitBulletColor
+            shootEffect: shootSmallColor
+            smokeEffect: hitLaserColor
+            
+            healPercent: 2
+            collidesTeam: true
+            reflectable: false
+
+            trailWidth: 1.5
+            trailLength: 5
+            trailColor: ffe18f
+            backColor: ffe18f
+            hitColor: ffe18f
+            lightColor: ffe18f
+            frontColor: ffffff
+
+            chargeEffect: {
+                type: ParticleEffect
+                particles: 1
+                lifetime: 20
+                sizeFrom: 8
+                sizeTo: 0
+                length: 0
+                baseLength: 0
+                cone: 360
+                interp: pow2In
+                followParent: true
+                rotWithParent: true
+                colorFrom: ffe18f00
+                colorTo: ffe18f
+            }
+        }
+    }
+    //laser
+    {
+        top: false
+        reload: 30
+        x: 7
+        y: -0.5
+        recoil: 1
+        shoot: {
+            firstShotDelay: 20
+            shots: 2
+            shotDelay: 6
+        }
+        shootSound: shootLocus
+
+        bullet: {
+            type: LaserBulletType
+            length: 150
+            width: 5
+            sideLength: 10
+            sideWidth: 0.6
+            smokeEffect: colorSpark
+            damage: 19
+            
+            hitColor: feb380
+            hitEffect: hitBulletColor
+            endEffect: hitBulletColor
+            pierce: true
+            pierceCap: 1
+            pierceArmor: true
+            pierceBuilding: false
+            
+            colors: [ffe18f, ffe18f, ffffff]
+            
+            shootEffect: {
+                type: MultiEffect
+                effects: [
+                    shootSmall
+                    sparkShoot
+                ]
+            }
+        }
+    }
+]
+alwaysUnlocked: false

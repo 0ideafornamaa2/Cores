@@ -1,0 +1,26 @@
+type: CoreBlock
+requirements: [
+    copper/5000
+    metaglass/4500
+    titanium/4000
+    silicon/4000
+]
+category: effect
+
+unitType: iota
+health: 5000
+armor: 2
+itemCapacity: 10000
+size: 4
+thrusterLength: 8.5
+
+unitCapModifier: 18
+research: {
+    parent: core-foundation
+    requirements: [
+        copper/37500
+        metaglass/31000
+        titanium/27500
+        silicon/24000
+    ]
+}
