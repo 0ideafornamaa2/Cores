@@ -1,0 +1,27 @@
+{
+    "name": "cores",
+    "displayName": "Noyau",
+    "author": "[#88a4ff[]]Zorro",
+    "version": 0.1,
+    "minGameVersion": 160,
+    "dependencies": [],
+    "repo": "0ideafornamaa2/Noyau",
+    "description": 
+    ''' 
+    Adds optional Core: Foundation and Core: Nucleus upgrades using mid-or-late game resources.
+    Probably will have more content in future.
+    Also resprites some copy-paste sprites such as Hydrogen, Nitrogen, Mend Projector, walls(WIP) and etc.
+    
+    [accent]Translateable to:
+    English
+    Українська
+    Русский
+    ''',
+    "contentOrder": [
+        "core-stronghold",
+        "core-nexus",
+
+        "iota",
+        "zeta"
+    ]
+}
