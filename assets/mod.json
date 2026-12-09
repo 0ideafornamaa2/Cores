@@ -1,7 +1,7 @@
 {
     "name": "cores",
     "displayName": "Noyau",
-    "author": "[#88a4ff[]]Zorro",
+    "author": "[#88a4ff[]]Challenge",
     "version": 0.1,
     "minGameVersion": 160,
     "dependencies": [],
