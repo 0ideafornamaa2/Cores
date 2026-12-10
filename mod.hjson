@@ -1,21 +1,11 @@
 name: "cores"
 displayName: "Noyau"
 author: "[#88a4ff[]]Challenge"
-version: 0.1
-minGameVersion: 160
-dependencies: []
 repo: "0ideafornamaa2/Noyau"
-description: 
-''' 
-Adds optional Core: Foundation and Core: Nucleus upgrades using mid-or-late game resources.
-Probably will have more content in future.
-Also resprites some copy-paste sprites such as Hydrogen, Nitrogen, Mend Projector, walls(WIP) and etc.
-
-[accent]Translateable to:
-English
-Українська
-Русский
-''' 
+description: "Adds optional Core: Foundation and Core: Nucleus upgrades using mid-or-late game resources.\nProbably will have more content in future.\nAlso resprites some copy-paste sprites such as Hydrogen, Nitrogen, Mend Projector, walls(WIP) and etc.\n\n[accent]Translateable to:\nEnglish\nУкраїнська\nРусский" 
+version: 1
+minGameVersion: 160
+hidden: false
 contentOrder: [
     core-stronghold
     core-nexus
@@ -23,4 +13,3 @@ contentOrder: [
     iota
     zeta
 ]
-hidden: false
