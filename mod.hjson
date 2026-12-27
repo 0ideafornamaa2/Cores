@@ -2,7 +2,7 @@ name: "cores"
 displayName: "Cores"
 author: "[#88a4ff[]]Challenge"
 description: "Adds optional Core: Foundation and Core: Nucleus upgrades using mid-or-late game resources.\nProbably will have more content in future.\n\nAlso resprites some copy-paste sprites such as Hydrogen, Nitrogen, Mend Projector, walls(WIP) and etc.\n\n[accent]Translateable to:\nEnglish\nУкраїнська\nРусский"
-version: "1.0"
+version: "1.1"
 minGameVersion: "160"
 dependencies: [ ]
 hidden: true
